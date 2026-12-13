@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Интерактивная страница артиста и музыкальных клипов, включая три версии трека «Смени канал».
+
+**EN.** Interactive artist and music-video page featuring three versions of the track “Change the Channel”.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/DirtyGen) · [Открыть / Open](https://genocide12.github.io/DirtyGen/)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # DIRTYGEN — «Смени канал»
 
 > Смени канал — смени взгляд.
