@@ -1,3 +1,24 @@
+<!-- GEN-REPO-SHOWCASE -->
+<p align="center"><img src=".github/gen-cover.svg" alt="DIRTYGEN — project cover" width="100%"></p>
+
+# DIRTYGEN
+
+[Русский](#русский) · [English](#english) · [Website](https://genocide12.github.io/DirtyGen/) · [Releases](https://github.com/Genocide12/DirtyGen/releases) · [Issues](https://github.com/Genocide12/DirtyGen/issues) · [GEN Projects](https://genocide12.github.io/)
+
+## Русский
+
+Интерактивная страница артиста и музыкальных клипов, включая три версии трека «Смени канал».
+
+[Инструкции и запуск](.github/GEN-GUIDE.md)
+
+## English
+
+Interactive artist and music-video page featuring three versions of the track “Change the Channel”.
+
+[Setup and release notes](.github/GEN-GUIDE.md)
+
+<!-- /GEN-REPO-SHOWCASE -->
+
 <!-- GEN-CATALOG-OVERVIEW -->
 ## О проекте / About
 
